@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 316 skills और 15 agents, एक ही जगह**
+**Content creation के लिए 318 skills और 15 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-316-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-318-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -277,7 +277,7 @@
 </details>
 
 <details>
-<summary><b>🔍 SEO & Marketing (59)</b></summary>
+<summary><b>🔍 SEO & Marketing (61)</b></summary>
 
 | Skill | काम |
 |---|---|
@@ -297,6 +297,8 @@
 | [`indexing-issue-auditor`](skills/indexing-issue-auditor/SKILL.md) | High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl bu |
 | [`pagespeed-enhancer`](skills/pagespeed-enhancer/SKILL.md) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessi |
 | [`vibecode-production-qa-validator`](skills/vibecode-production-qa-validator/SKILL.md) | 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, A |
+| [`test-harness`](skills/test-harness/SKILL.md) | Writing or running tests, proving a fix, a red or flaky run, a fix that didn't land, 'is it verified', 'run the gate': t |
+| [`clerk-production`](skills/clerk-production/SKILL.md) | Setting up or changing Clerk sign-in, organizations, roles or billing on Next.js, or sign-in that does nothing or lands  |
 | [`brand-growth-system-builder`](skills/brand-growth-system-builder/SKILL.md) | Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, con |
 | [`brand-guidelines-anthropic`](skills/brand-guidelines-anthropic/SKILL.md) | To access Anthropic's official brand identity and style resources, use this skill. |
 | [`brand-guidelines-community`](skills/brand-guidelines-community/SKILL.md) | Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and typography only when |

@@ -304,6 +304,8 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | youtube-transcript-skills | tubeagentkit/youtube-transcript-skills | MIT | tubeagentkit |
 | zach-d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | video-studio-core | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
+| test-harness | phuryn/product-engineering | MIT | Pawel Huryn |
+| clerk-production | phuryn/product-engineering | MIT | Pawel Huryn |
 | devanagari-3d-lyrics | provided by the pack owner | MIT | roshanrkt28-del |
 | multi-voice-horror-drama | provided by the pack owner | MIT | roshanrkt28-del |
 | beat-sync-reel-editor | provided by the pack owner | MIT | roshanrkt28-del |
