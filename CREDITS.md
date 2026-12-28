@@ -302,9 +302,14 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | youtube-summarizer | community | MIT | community |
 | youtube-transcript | davidondrej/skills | MIT | davidondrej |
 | youtube-transcript-skills | tubeagentkit/youtube-transcript-skills | MIT | tubeagentkit |
-| zach-3d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | zach-d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | video-studio-core | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
+| devanagari-3d-lyrics | provided by the pack owner | MIT | roshanrkt28-del |
+| multi-voice-horror-drama | provided by the pack owner | MIT | roshanrkt28-del |
+| beat-sync-reel-editor | provided by the pack owner | MIT | roshanrkt28-del |
+| style-and-character-lock | provided by the pack owner | MIT | roshanrkt28-del |
+| long-video-chunk-pipeline | provided by the pack owner | MIT | roshanrkt28-del |
+| 3d-render-engine-router | provided by the pack owner | MIT | roshanrkt28-del |
 | godot-nodes-scenes | gamedev-skills/awesome-gamedev-agent-skills | Apache-2.0 | see source |
 | frame-capture | Moh4696/open-3d-skills | MIT | see source |
 | schema-markup-generator | self | CC-BY-4.0 | Original AAS prose contributed in PR #638. Code and third-party material have separate terms. |

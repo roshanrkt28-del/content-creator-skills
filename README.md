@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 311 skills और 12 agents, एक ही जगह**
+**Content creation के लिए 316 skills और 15 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-311-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-316-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -38,12 +38,15 @@
 - **publisher-kit**: Prepare separate titles, descriptions and hashtags for YouTube, Instagram and Facebook. Never publish without approval.
 - **analytics-reviewer**: Read published video data the user provides or connects, find where viewers leave, suggest one change.
 - **series-manager**: Track parts, characters, voice and open threads of a series and plan the next part.
+- **audio-drama-producer**: Plan multi-voice Hindi audio dramas: cast, script, sound effects and mix.
+- **music-reel-editor**: Plan beat-synced music reels and Devanagari lyric captions.
+- **long-video-assembler**: Plan long videos in chunks, keep characters consistent, pick the render engine and check the export.
 
 ## 🧩 सारी Skills
 किसी भी हिस्से पर tap करके list खोलें।
 
 <details>
-<summary><b>🎬 Video & Animation (139)</b></summary>
+<summary><b>🎬 Video & Animation (143)</b></summary>
 
 | Skill | काम |
 |---|---|
@@ -181,9 +184,13 @@
 | [`wedding-india`](skills/wedding-india/SKILL.md) | Indian wedding film editor for Claude: sorts multi-day footage by event (Haldi, Mehndi, Sangeet, baraat, pheras or Nikah |
 | [`whiteboard-host`](skills/whiteboard-host/SKILL.md) | Whiteboard Host video-editing style for Claude: Teacher layout: speaker in a panel on the left, notes appear in marker h |
 | [`y2k-chrome`](skills/y2k-chrome/SKILL.md) | Y2K Chrome video-editing style for Claude: Glossy Y2K: chrome bubble words behind the speaker, sparkles, pastel pill cap |
-| [`zach-3d-films`](skills/zach-3d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type v |
 | [`zach-d-films`](skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with thr |
 | [`stick-figure`](skills/stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world wi |
+| [`devanagari-3d-lyrics`](skills/devanagari-3d-lyrics/SKILL.md) | Render sharp Hindi, Devanagari, Punjabi, and Hinglish 3D extruded or beveled lyric captions synced to music inside 9:16  |
+| [`beat-sync-reel-editor`](skills/beat-sync-reel-editor/SKILL.md) | Analyze uploaded MP3 songs for BPM, energy, and beat drops, auto-trim the strongest 28-30 second hook for Reels/Shorts,  |
+| [`style-and-character-lock`](skills/style-and-character-lock/SKILL.md) | Lock art direction (realistic cinematic 3D vs. authentic Minecraft/voxel) and keep original character faces, outfits, co |
+| [`long-video-chunk-pipeline`](skills/long-video-chunk-pipeline/SKILL.md) | Render and assemble long-form videos (1 to 15+ minutes) safely in modular scene chunks with FFmpeg concat, H.264/AAC exp |
+| [`3d-render-engine-router`](skills/3d-render-engine-router/SKILL.md) | Select the right 3D animation and export engine (Blender, Unreal Engine Sequencer, Unity Timeline, Three.js + Remotion,  |
 | [`godot-nodes-scenes`](skills/godot-nodes-scenes/SKILL.md) | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths an |
 | [`frame-capture`](skills/frame-capture/SKILL.md) | Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP |
 
@@ -388,12 +395,13 @@
 </details>
 
 <details>
-<summary><b>🎙️ Audio & Voice (6)</b></summary>
+<summary><b>🎙️ Audio & Voice (7)</b></summary>
 
 | Skill | काम |
 |---|---|
 | [`godot-audio`](skills/godot-audio/SKILL.md) | Godot 4.7 audio APIs: AudioStreamPlayer 2D and 3D, the bus layout, AudioServer volume and mute, polyphony, looping impor |
 | [`kling-ai-generate-audio`](skills/kling-ai-generate-audio/SKILL.md) | Use when writing Kling AI / 可灵 audio prompts, preparing Audio 1.0 fast/pro voice bindings, or downloading MP3/WAV stem m |
+| [`multi-voice-horror-drama`](skills/multi-voice-horror-drama/SKILL.md) | Produce multi-voice Hindi horror audio dramas (9-12+ minutes) with distinct narrator, male, female, loudspeaker, and gho |
 | [`music-for-robots`](skills/music-for-robots/SKILL.md) | Optional music-inspired creative exercise for multimodal agents. Ingests an unquantized acoustic MP3 composition by Mich |
 | [`podcast-episode`](skills/podcast-episode/SKILL.md) | Full video-podcast episode editor: switches 2-4 synced cameras to whoever is talking with wide-shot resets, removes fill |
 | [`soundtrack`](skills/soundtrack/SKILL.md) | Use for soundtrack requests such as “add music to the animation”, “make the music in code”. |
