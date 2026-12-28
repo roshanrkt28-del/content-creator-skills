@@ -14,14 +14,6 @@ license: CC-BY-4.0
 license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/1bd58ddfe21f8a2f716146e23c5f02e7172561a9/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1697. Code and third-party material have separate terms."
 ---
-## Supporting material availability
-
-This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
-
-- `../../references/backlink-directory-master-list.md`
-
-Obtain the required material from the [declared upstream source](https://github.com/WHOISABHISHEKADHIKARI/sme-ops-system-builder), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
-
 
 # SEO Directories & Backlinks
 

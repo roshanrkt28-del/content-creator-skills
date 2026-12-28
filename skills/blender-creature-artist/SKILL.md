@@ -113,7 +113,7 @@ Mechanical + organic:
 |-------|-----------|-----------|
 | Quadruped anatomy | [`references/quadruped-anatomy.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/creature-artist/references/quadruped-anatomy.md) | Four-legged creatures |
 | Flying creatures | [`references/flying-creatures.md`](https://github.com/arjun988/blender-skills/blob/7b6c2b12b00c9774d4e504f785db32ce9761f250/.claude/skills/creature-artist/references/flying-creatures.md) | Wings, flight |
-| Pipeline | `../references/asset-pipeline.md` | Phase context |
+| Pipeline | `references/asset-pipeline.md` | Phase context |
 
 ## Style Integration
 

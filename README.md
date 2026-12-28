@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 304 skills और 12 agents, एक ही जगह**
+**Content creation के लिए 311 skills और 12 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-304-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-311-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -43,7 +43,7 @@
 किसी भी हिस्से पर tap करके list खोलें।
 
 <details>
-<summary><b>🎬 Video & Animation (137)</b></summary>
+<summary><b>🎬 Video & Animation (139)</b></summary>
 
 | Skill | काम |
 |---|---|
@@ -184,6 +184,8 @@
 | [`zach-3d-films`](skills/zach-3d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type v |
 | [`zach-d-films`](skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with thr |
 | [`stick-figure`](skills/stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world wi |
+| [`godot-nodes-scenes`](skills/godot-nodes-scenes/SKILL.md) | Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths an |
+| [`frame-capture`](skills/frame-capture/SKILL.md) | Records any web page (three.js, WebGL, canvas, GSAP, CSS animation, scroll-driven video) to a perfectly smooth 60 fps MP |
 
 </details>
 
@@ -268,7 +270,7 @@
 </details>
 
 <details>
-<summary><b>🔍 SEO & Marketing (54)</b></summary>
+<summary><b>🔍 SEO & Marketing (59)</b></summary>
 
 | Skill | काम |
 |---|---|
@@ -283,6 +285,11 @@
 | [`boring-marketing-positioning-angles`](skills/boring-marketing-positioning-angles/SKILL.md) | Build positioning options and an ad matrix from customer and competitive research. |
 | [`boring-marketing-site-audit`](skills/boring-marketing-site-audit/SKILL.md) | Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken lin |
 | [`boring-marketing-start-here`](skills/boring-marketing-start-here/SKILL.md) | Build project marketing context from business evidence and route work to a matching skill. |
+| [`schema-markup-generator`](skills/schema-markup-generator/SKILL.md) | Generate and implement JSON-LD structured data for web apps, blogs, FAQs, and SaaS sites. Supports WebSite, SoftwareAppl |
+| [`social-metadata-hardening`](skills/social-metadata-hardening/SKILL.md) | Fix social sharing previews so URLs render as rich cards on Facebook, LinkedIn, X/Twitter, WhatsApp, Telegram, and more. |
+| [`indexing-issue-auditor`](skills/indexing-issue-auditor/SKILL.md) | High-level technical SEO and site architecture auditor. Invoke to scan local or live environments for indexing, crawl bu |
+| [`pagespeed-enhancer`](skills/pagespeed-enhancer/SKILL.md) | Scan, audit, and fix web performance issues across all four Lighthouse/PageSpeed Insights pillars — Performance, Accessi |
+| [`vibecode-production-qa-validator`](skills/vibecode-production-qa-validator/SKILL.md) | 13-phase production QA for fullstack Next.js apps: build verification, SEO tags, OG images, favicon, route regression, A |
 | [`brand-growth-system-builder`](skills/brand-growth-system-builder/SKILL.md) | Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, con |
 | [`brand-guidelines-anthropic`](skills/brand-guidelines-anthropic/SKILL.md) | To access Anthropic's official brand identity and style resources, use this skill. |
 | [`brand-guidelines-community`](skills/brand-guidelines-community/SKILL.md) | Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and typography only when |

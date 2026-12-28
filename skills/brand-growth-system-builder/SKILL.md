@@ -14,16 +14,6 @@ license: CC-BY-4.0
 license_source: "https://github.com/sickn33/agentic-awesome-skills/blob/0c9287929b7570f2abf21a6aa4da5b3ba8652920/LICENSE-CONTENT"
 license_attribution: "Original AAS prose contributed in PR #1689. Code and third-party material have separate terms."
 ---
-## Supporting material availability
-
-This catalog copy contains the inline guidance below, but does not include the following supporting paths. They are external prerequisites, not bundled files:
-
-- `../../references/free-design-resource-map.md`
-- `../../references/print-brand-kit-specs.md`
-- `../../references/backlink-directory-master-list.md`
-
-Obtain the required material from the [declared upstream source](https://github.com/WHOISABHISHEKADHIKARI/sme-ops-system-builder), or from a user-provided installation of that source. Resolve each path relative to that installation, inspect its contents, and verify any applicable license and execution prerequisites. Do not run a command or claim a referenced procedure was followed until its required file exists. Do not fabricate the missing scripts or treat an unrelated file with the same name as equivalent. Independent steps fully documented here can proceed within the user’s authorized scope; report any dependent step as unavailable.
-
 
 # Brand & Growth System Builder
 

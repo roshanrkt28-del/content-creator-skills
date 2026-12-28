@@ -305,6 +305,13 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | zach-3d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | zach-d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | video-studio-core | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
+| godot-nodes-scenes | gamedev-skills/awesome-gamedev-agent-skills | Apache-2.0 | see source |
+| frame-capture | Moh4696/open-3d-skills | MIT | see source |
+| schema-markup-generator | self | CC-BY-4.0 | Original AAS prose contributed in PR #638. Code and third-party material have separate terms. |
+| social-metadata-hardening | self | CC-BY-4.0 | Original AAS prose contributed in PR #638. Code and third-party material have separate terms. |
+| indexing-issue-auditor | self | CC-BY-4.0 | Original AAS prose contributed in PR #509. Code and third-party material have separate terms. |
+| pagespeed-enhancer | personal | CC-BY-4.0 | Guide submitted by WHOISABHISHEKADHIKARI in PR #683. Applies to original written content. Code and third-party material have separate terms. |
+| vibecode-production-qa-validator | self | CC-BY-4.0 | Original AAS prose contributed in PR #638. Code and third-party material have separate terms. |
 | stick-figure | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | boring-marketing-start-here | boringmarketer/boring-marketing-skills | MIT | Boring Marketing, LLC |
 | kling-ai-generate-image | klingai-tech/claude-plugin | MIT | Kling AI |
@@ -312,3 +319,5 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 The `kit/` folder is from claude-animation-skills (MIT, Artem Novitckii); fonts keep their OFL licences in `kit/fonts/`.
 
 Changed: `kit/setup.sh` now falls back to npm when the GSAP download from cdnjs fails.
+
+Later additions: missing supporting files were copied from each skill's original repository (same licence). Files marked "Written for this pack" are ours (MIT). A few links and "missing material" notices were updated to match.

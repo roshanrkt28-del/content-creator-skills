@@ -101,7 +101,7 @@ mix), render to a separate composite and finish with `--out ad30_textless.mp4`.
   - hold ≥ 3 s; keep inside title-safe; never over the product.
 - **Logo + CTA:** `{"type": "image", "image": "{logo}", "start": 26, "end": 30, "in": "springPop", "w": 520}` and a
   `chip` with the URL; land the logo on a downbeat (`"music": {"fitTo": "beats", "endButton": true}`).
-- **Product callouts:** `callout` or `pointer` elements from `references/motion.md` on the feature being shown.
+- **Product callouts:** `callout` or `pointer` elements from `../video-studio-core/references/motion.md` on the feature being shown.
 - **Price/offer:** `counter` only for approved numbers; check `prefix`/`suffix`.
 - **Colour:** `"color": {"look": "clean-commercial", "intensity": 0.5, "match": "product_ref.png"}`.
 - **Audio:** `"audio": {"platform": "youtube", "voice": {"denoise": "light", "eq": "broadcast"}}`,
