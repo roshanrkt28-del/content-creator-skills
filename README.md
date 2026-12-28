@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 300 skills और 12 agents, एक ही जगह**
+**Content creation के लिए 301 skills और 12 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-300-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-301-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -18,7 +18,7 @@
 ## 📊 क्या क्या है
 | हिस्सा | Skills |
 |---|---|
-| 🎬 Video & Animation | 134 |
+| 🎬 Video & Animation | 135 |
 | 📱 YouTube, Instagram & Social | 23 |
 | ✍️ Script & Writing | 41 |
 | 🔍 SEO & Marketing | 53 |
@@ -43,10 +43,11 @@
 किसी भी हिस्से पर tap करके list खोलें।
 
 <details>
-<summary><b>🎬 Video & Animation (134)</b></summary>
+<summary><b>🎬 Video & Animation (135)</b></summary>
 
 | Skill | काम |
 |---|---|
+| [`video-studio-core`](skills/video-studio-core/SKILL.md) | Shared engine and editor brain for the Video Studio skills. Transcribes and cuts raw footage like a professional editor  |
 | [`accessibility-pack`](skills/accessibility-pack/SKILL.md) | Accessibility pack for any finished Video Studio edit: SDH subtitles with [sound] tags and speaker IDs, broadcast-rule c |
 | [`ad-ladder`](skills/ad-ladder/SKILL.md) | Ad ladder editor for Claude: turns one commercial shoot (talent takes, product shots, supers, a licensed track) into a f |
 | [`ai-video-pricing`](skills/ai-video-pricing/SKILL.md) | Query live AI video model pricing, direct API floors, and 1x-3x retry-adjusted cost-per-clip budgets using AIVideoWatch  |
@@ -392,6 +393,11 @@
 
 ## 🔎 Keywords
 `claude skills` · `claude plugin` · `content creator` · `youtube shorts` · `instagram reels` · `hindi video` · `video script` · `hashtag research` · `caption editing` · `seo for youtube` · `ai agents`
+
+## ⚙️ Video skills के लिए setup
+ये skills कंप्यूटर पर tools चलाती हैं (Python, ffmpeg; animation के लिए Node.js भी)। सिर्फ़ phone app में सब काम नहीं करेंगी।
+- Animation: `bash kit/setup.sh` (Windows: `kit/setup.ps1`)
+- Video editing: पहले `video-studio-core` की SKILL.md पढ़ें
 
 ## 🧭 कैसे इस्तेमाल करें
 1. Plugin install करें (ऊपर दिए तरीके से)।

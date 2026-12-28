@@ -304,3 +304,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | youtube-transcript-skills | tubeagentkit/youtube-transcript-skills | MIT | tubeagentkit |
 | zach-3d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | zach-d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
+| video-studio-core | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
+
+The `kit/` folder is from claude-animation-skills (MIT, Artem Novitckii); fonts keep their OFL licences in `kit/fonts/`.
