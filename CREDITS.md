@@ -310,3 +310,5 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | kling-ai-generate-image | klingai-tech/claude-plugin | MIT | Kling AI |
 
 The `kit/` folder is from claude-animation-skills (MIT, Artem Novitckii); fonts keep their OFL licences in `kit/fonts/`.
+
+Changed: `kit/setup.sh` now falls back to npm when the GSAP download from cdnjs fails.

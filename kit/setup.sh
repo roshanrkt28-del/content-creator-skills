@@ -83,7 +83,13 @@ install_browsers || echo "  could not unzip the browsers here; handing over to P
 mkdir -p "$KIT/vendor"
 if [ ! -s "$KIT/vendor/gsap.min.js" ]; then
   say "fetching GSAP"
-  fetch "$KIT/vendor/gsap.min.js" https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js
+  # cloud workspaces often allow only package registries, so fall back to npm
+  fetch "$KIT/vendor/gsap.min.js" https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js || {
+    g=$(mktemp -d)
+    (cd "$g" && npm pack gsap@3.12.5 --silent >/dev/null && tar -xzf gsap-3.12.5.tgz package/dist/gsap.min.js)
+    cp "$g/package/dist/gsap.min.js" "$KIT/vendor/gsap.min.js"
+    rm -rf "$g"
+  }
 fi
 
 say "warming up HyperFrames (first run downloads it)"
