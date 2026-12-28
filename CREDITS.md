@@ -304,6 +304,18 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | youtube-transcript-skills | tubeagentkit/youtube-transcript-skills | MIT | tubeagentkit |
 | zach-d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | video-studio-core | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
+| hyperframes | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| hyperframes-cli | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| hyperframes-registry | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| remotion-to-hyperframes | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| slideshow | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| media-use | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| style-sampling | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| reverse-any-video | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| captions-overlay | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| cut-the-curve | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| seam-craft | heygen-com/hyperframes | Apache-2.0 | HeyGen |
+| changelog-video | heygen-com/hyperframes | Apache-2.0 | HeyGen |
 | test-harness | phuryn/product-engineering | MIT | Pawel Huryn |
 | clerk-production | phuryn/product-engineering | MIT | Pawel Huryn |
 | devanagari-3d-lyrics | provided by the pack owner | MIT | roshanrkt28-del |
@@ -328,3 +340,5 @@ The `kit/` folder is from claude-animation-skills (MIT, Artem Novitckii); fonts 
 Changed: `kit/setup.sh` now falls back to npm when the GSAP download from cdnjs fails.
 
 Later additions: missing supporting files were copied from each skill's original repository (same licence). Files marked "Written for this pack" are ours (MIT). A few links and "missing material" notices were updated to match.
+
+HyperFrames skills (Apache-2.0) are unchanged; see the upstream LICENSE in `licenses/`.

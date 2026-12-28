@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 318 skills और 15 agents, एक ही जगह**
+**Content creation के लिए 330 skills और 15 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-318-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-330-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -186,6 +186,18 @@
 | [`y2k-chrome`](skills/y2k-chrome/SKILL.md) | Y2K Chrome video-editing style for Claude: Glossy Y2K: chrome bubble words behind the speaker, sparkles, pastel pill cap |
 | [`zach-d-films`](skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with thr |
 | [`stick-figure`](skills/stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world wi |
+| [`hyperframes`](skills/hyperframes/SKILL.md) | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, |
+| [`hyperframes-cli`](skills/hyperframes-cli/SKILL.md) | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and reco |
+| [`hyperframes-registry`](skills/hyperframes-registry/SKILL.md) | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kin |
+| [`remotion-to-hyperframes`](skills/remotion-to-hyperframes/SKILL.md) | Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first |
+| [`slideshow`](skills/slideshow/SKILL.md) | Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with spe |
+| [`media-use`](skills/media-use/SKILL.md) | Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and genera |
+| [`style-sampling`](skills/style-sampling/SKILL.md) | Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand  |
+| [`reverse-any-video`](skills/reverse-any-video/SKILL.md) | Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated  |
+| [`captions-overlay`](skills/captions-overlay/SKILL.md) | Overlay doctrine for captions in HyperFrames videos — the caption MODEL (drop / rail / embed) and the rule that captions |
+| [`cut-the-curve`](skills/cut-the-curve/SKILL.md) | The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, ra |
+| [`seam-craft`](skills/seam-craft/SKILL.md) | Render-correctness doctrine for scene-to-scene seams in HyperFrames launch videos — the prerequisites that make transiti |
+| [`changelog-video`](skills/changelog-video/SKILL.md) | Turn a weekly changelog .md into a finished branded changelog video (square 1080, ~45-60s, Annie VO, animated brand back |
 | [`devanagari-3d-lyrics`](skills/devanagari-3d-lyrics/SKILL.md) | Render sharp Hindi, Devanagari, Punjabi, and Hinglish 3D extruded or beveled lyric captions synced to music inside 9:16  |
 | [`beat-sync-reel-editor`](skills/beat-sync-reel-editor/SKILL.md) | Analyze uploaded MP3 songs for BPM, energy, and beat drops, auto-trim the strongest 28-30 second hook for Reels/Shorts,  |
 | [`style-and-character-lock`](skills/style-and-character-lock/SKILL.md) | Lock art direction (realistic cinematic 3D vs. authentic Minecraft/voxel) and keep original character faces, outfits, co |
