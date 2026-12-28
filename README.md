@@ -390,5 +390,16 @@
 
 </details>
 
+## 🔎 Keywords
+`claude skills` · `claude plugin` · `content creator` · `youtube shorts` · `instagram reels` · `hindi video` · `video script` · `hashtag research` · `caption editing` · `seo for youtube` · `ai agents`
+
+## 🧭 कैसे इस्तेमाल करें
+1. Plugin install करें (ऊपर दिए तरीके से)।
+2. Skill का नाम लिखकर पूछें, जैसे: **"hindi-reel-script का इस्तेमाल करके 50 सेकंड की script लिखो"**।
+3. Connectors (जैसे ElevenLabs, YouTube) अपने account से अलग से जोड़ें।
+
+## 🤝 सुधार और नई skills
+कोई skill ठीक न लगे, या कोई नई skill चाहिए, तो Issue खोलें। License वाली skills ही जोड़ी जाएँगी।
+
 ## 📜 License और Credits
 इस pack में लिखी नई skills और agents [MIT License](LICENSE) पर हैं। बाकी skills बिना बदले ली गई हैं और **अपने-अपने license** (MIT, Apache-2.0, CC BY 4.0) पर ही रहती हैं। पूरा हिसाब [CREDITS.md](CREDITS.md) और [licenses/](licenses) में है।
