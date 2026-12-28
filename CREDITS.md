@@ -305,5 +305,8 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | zach-3d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | zach-d-films | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | video-studio-core | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
+| stick-figure | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
+| boring-marketing-start-here | boringmarketer/boring-marketing-skills | MIT | Boring Marketing, LLC |
+| kling-ai-generate-image | klingai-tech/claude-plugin | MIT | Kling AI |
 
 The `kit/` folder is from claude-animation-skills (MIT, Artem Novitckii); fonts keep their OFL licences in `kit/fonts/`.

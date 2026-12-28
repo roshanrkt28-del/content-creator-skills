@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 301 skills और 12 agents, एक ही जगह**
+**Content creation के लिए 304 skills और 12 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-301-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-304-blue) ![Agents](https://img.shields.io/badge/Agents-12-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -43,7 +43,7 @@
 किसी भी हिस्से पर tap करके list खोलें।
 
 <details>
-<summary><b>🎬 Video & Animation (135)</b></summary>
+<summary><b>🎬 Video & Animation (137)</b></summary>
 
 | Skill | काम |
 |---|---|
@@ -108,6 +108,7 @@
 | [`interview-doc`](skills/interview-doc/SKILL.md) | Documentary / interview editor: transcribes the interviews, builds a paper edit and a radio edit (the story in sound fir |
 | [`kinetic-launch`](skills/kinetic-launch/SKILL.md) | Kinetic Launch video style for Claude: Type-only motion piece: bold words slam in one after another in sync with the bea |
 | [`kling-ai-generate-video`](skills/kling-ai-generate-video/SKILL.md) | Use when writing Kling AI / 可灵 video prompts and storyboards or generating 3-45s videos (4.5 Preview/4.0, draft_to_final |
+| [`kling-ai-generate-image`](skills/kling-ai-generate-image/SKILL.md) | Use when writing Kling AI / 可灵 image prompts, generating posters/product stills, or editing images via text_to_image and |
 | [`kurzgesagt`](skills/kurzgesagt/SKILL.md) | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. Deep navy-purple space with twinkling stars, flat  |
 | [`law-explainer-factcheck`](skills/law-explainer-factcheck/SKILL.md) | Use before publishing law, rights or government scheme videos. |
 | [`localise-dub`](skills/localise-dub/SKILL.md) | Localisation and dubbing editor for Claude: takes a finished video and makes a version in another language: transcript,  |
@@ -182,6 +183,7 @@
 | [`y2k-chrome`](skills/y2k-chrome/SKILL.md) | Y2K Chrome video-editing style for Claude: Glossy Y2K: chrome bubble words behind the speaker, sparkles, pastel pill cap |
 | [`zach-3d-films`](skills/zach-3d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) entirely in code with three.js, in the style of Zack D. Films-type v |
 | [`zach-d-films`](skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with thr |
+| [`stick-figure`](skills/stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world wi |
 
 </details>
 
@@ -266,7 +268,7 @@
 </details>
 
 <details>
-<summary><b>🔍 SEO & Marketing (53)</b></summary>
+<summary><b>🔍 SEO & Marketing (54)</b></summary>
 
 | Skill | काम |
 |---|---|
@@ -280,6 +282,7 @@
 | [`boring-marketing-local-seo-plan`](skills/boring-marketing-local-seo-plan/SKILL.md) | Prioritize local SEO fixes, service coverage and location page decisions. |
 | [`boring-marketing-positioning-angles`](skills/boring-marketing-positioning-angles/SKILL.md) | Build positioning options and an ad matrix from customer and competitive research. |
 | [`boring-marketing-site-audit`](skills/boring-marketing-site-audit/SKILL.md) | Crawl a site and prioritize technical SEO fixes. Use to check robots.txt, sitemaps, noindex, duplicate pages, broken lin |
+| [`boring-marketing-start-here`](skills/boring-marketing-start-here/SKILL.md) | Build project marketing context from business evidence and route work to a matching skill. |
 | [`brand-growth-system-builder`](skills/brand-growth-system-builder/SKILL.md) | Route requests across 13 brand and growth modules. Use when an SME needs help choosing branding, website, local SEO, con |
 | [`brand-guidelines-anthropic`](skills/brand-guidelines-anthropic/SKILL.md) | To access Anthropic's official brand identity and style resources, use this skill. |
 | [`brand-guidelines-community`](skills/brand-guidelines-community/SKILL.md) | Compatibility alias of brand-guidelines-anthropic. Apply the local snapshot of Anthropic colors and typography only when |
