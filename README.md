@@ -2,9 +2,9 @@
 
 # 🎬 Content Creator Skills
 
-**Content creation के लिए 330 skills और 15 agents, एक ही जगह**
+**Content creation के लिए 324 skills और 15 agents, एक ही जगह**
 
-![Skills](https://img.shields.io/badge/Skills-330-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
+![Skills](https://img.shields.io/badge/Skills-324-blue) ![Agents](https://img.shields.io/badge/Agents-15-purple) ![Claude](https://img.shields.io/badge/Claude-Plugin-orange) ![Hindi](https://img.shields.io/badge/Hindi-friendly-green)
 
 </div>
 
@@ -80,7 +80,6 @@
 | [`conference-talk`](skills/conference-talk/SKILL.md) | Conference talk editor for Claude: turns a keynote, panel, meetup or webinar recording (speaker camera plus slides) into |
 | [`countdown-list`](skills/countdown-list/SKILL.md) | Countdown List video-editing style for Claude: Top-N countdown: a big rank number stamps in for each item with its name  |
 | [`course-module`](skills/course-module/SKILL.md) | Online course lesson editor for Claude: turns a teacher's recording (talking head, slides or screen) into a clean 3-10 m |
-| [`dan-koe`](skills/dan-koe/SKILL.md) | Makes Dan Koe style minimal black-and-white line art for a reel. One white dot on pure black grows into a hairline tree  |
 | [`depth-type`](skills/depth-type/SKILL.md) | Depth Type video-editing style for Claude: A giant one-word headline sits behind the speaker's head and changes with eve |
 | [`device-fly`](skills/device-fly/SKILL.md) | Device Fly video style for Claude: Your screen recording on a 3D phone (or laptop) that flies in over a moving gradient, |
 | [`doc-real`](skills/doc-real/SKILL.md) | Doc Real video-editing style for Claude: Documentary realism: letterboxed frame, film grade, small lowercase subtitles a |
@@ -102,7 +101,6 @@
 | [`glow-cutout`](skills/glow-cutout/SKILL.md) | Glow Cutout video-editing style for Claude: You, cut out with a soft golden glow, over a blurred and darkened copy of yo |
 | [`gltf-animation-sampler-timing-audit`](skills/gltf-animation-sampler-timing-audit/SKILL.md) | Check decoded glTF transform key times and sampler output cardinality for STEP, LINEAR and CUBICSPLINE. |
 | [`godot-animation`](skills/godot-animation/SKILL.md) | Godot 4.7 animation APIs: AnimationPlayer, AnimationTree state machines, AnimatedSprite2D and create_tween() Tweens, wit |
-| [`graph`](skills/graph/SKILL.md) | Makes a minimal line-graph animation for a reel. A smooth black line draws itself on white (or white on black) while one |
 | [`grid-stage`](skills/grid-stage/SKILL.md) | Grid Stage video-editing style for Claude: Dark studio stage: your background becomes a black grid with a soft spotlight |
 | [`halo-cut`](skills/halo-cut/SKILL.md) | Halo Cut video-editing style for Claude: Clean premium reel: tight jump cuts, word-by-word captions, zoom punches on key |
 | [`highlighter-study`](skills/highlighter-study/SKILL.md) | Highlighter Study video-editing style for Claude: Study-notes look: key words in the captions get a yellow highlighter s |
@@ -112,7 +110,6 @@
 | [`kinetic-launch`](skills/kinetic-launch/SKILL.md) | Kinetic Launch video style for Claude: Type-only motion piece: bold words slam in one after another in sync with the bea |
 | [`kling-ai-generate-video`](skills/kling-ai-generate-video/SKILL.md) | Use when writing Kling AI / 可灵 video prompts and storyboards or generating 3-45s videos (4.5 Preview/4.0, draft_to_final |
 | [`kling-ai-generate-image`](skills/kling-ai-generate-image/SKILL.md) | Use when writing Kling AI / 可灵 image prompts, generating posters/product stills, or editing images via text_to_image and |
-| [`kurzgesagt`](skills/kurzgesagt/SKILL.md) | Makes a Kurzgesagt style flat-vector space explainer shot for a reel. Deep navy-purple space with twinkling stars, flat  |
 | [`law-explainer-factcheck`](skills/law-explainer-factcheck/SKILL.md) | Use before publishing law, rights or government scheme videos. |
 | [`localise-dub`](skills/localise-dub/SKILL.md) | Localisation and dubbing editor for Claude: takes a finished video and makes a version in another language: transcript,  |
 | [`logo-sting`](skills/logo-sting/SKILL.md) | Logo Sting video style for Claude: A 3-6 second logo reveal with light rays, a ring burst and the brand name typing in u |
@@ -127,7 +124,6 @@
 | [`micro-drama`](skills/micro-drama/SKILL.md) | Vertical micro-drama series editor: cuts scripted footage into binge-able 60-120 s 9:16 episodes - a 3-5 s recap or cold |
 | [`minecraft`](skills/minecraft/SKILL.md) | Makes a Minecraft-style blocky voxel animation for a reel. A cottage builds itself block by block on a grassy hill, abou |
 | [`minimal-mono`](skills/minimal-mono/SKILL.md) | Minimal Mono video-editing style for Claude: Quiet and premium: small lowercase captions, slow push-in, faded film tone. |
-| [`minimalistic-graphics`](skills/minimalistic-graphics/SKILL.md) | Makes a minimal black-and-white line-art animation for a reel. Thin outlined steps rise one by one, a white dot hops up  |
 | [`motion-animation`](skills/motion-animation/SKILL.md) | Design interruptible React enter and exit transitions with Motion and diagnose missing exits. |
 | [`motion-art-direction`](skills/motion-art-direction/SKILL.md) | Use for motion art direction requests such as “direct a motion graphics video”, “do creative/art direction for a video”. |
 | [`music-video`](skills/music-video/SKILL.md) | Music-video editor: syncs every performance take to the master track, builds a performance 'multicam' of takes, intercut |
@@ -185,7 +181,6 @@
 | [`whiteboard-host`](skills/whiteboard-host/SKILL.md) | Whiteboard Host video-editing style for Claude: Teacher layout: speaker in a panel on the left, notes appear in marker h |
 | [`y2k-chrome`](skills/y2k-chrome/SKILL.md) | Y2K Chrome video-editing style for Claude: Glossy Y2K: chrome bubble words behind the speaker, sparkles, pastel pill cap |
 | [`zach-d-films`](skills/zach-d-films/SKILL.md) | Makes a 3D cartoon "what if" explainer short (9:16) in the style of Zack D. Films-type videos, entirely in code with thr |
-| [`stick-figure`](skills/stick-figure/SKILL.md) | Makes a code-animated stick-figure explainer reel (9:16, 30 to 45 s) from a question or topic. A bright cartoon world wi |
 | [`hyperframes`](skills/hyperframes/SKILL.md) | Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, |
 | [`hyperframes-cli`](skills/hyperframes-cli/SKILL.md) | HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and reco |
 | [`hyperframes-registry`](skills/hyperframes-registry/SKILL.md) | About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kin |
@@ -245,7 +240,6 @@
 | Skill | काम |
 |---|---|
 | [`ai-blog-intro-writer`](skills/ai-blog-intro-writer/SKILL.md) | AI Blog Intro Writer. Use when working with topic and article angle, or article draft. |
-| [`article-illustrations`](skills/article-illustrations/SKILL.md) | Generate hand-drawn 16:9 article illustrations with the Grav character IP, sparse annotations, and absurd but clear visu |
 | [`avoid-ai-writing`](skills/avoid-ai-writing/SKILL.md) | Audit and rewrite prose for repetitive, vague, or formulaic wording while preserving meaning, evidence, and the writer's |
 | [`blog-refresher`](skills/blog-refresher/SKILL.md) | Refresh and improve existing blog posts to outrank competitors using a 6-phase content audit and SERP gap analysis. Use  |
 | [`blog-title-generator`](skills/blog-title-generator/SKILL.md) | Blog Title Generator. Use when working with topic or page summary. |

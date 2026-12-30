@@ -51,7 +51,7 @@ say "installing three.js and Playwright into kit/node_modules"
 
 # Playwright's own installer can hang while unzipping on new Node releases (the download finishes, the unzip never does).
 # So download and unzip each browser here, then write the marker Playwright looks for; its installer then has nothing left to do.
-say "installing Playwright's Chromium (the /zach-d-films and /stick-figure engines render with it)"
+say "installing Playwright's Chromium (the /zach-d-films engine renders with it)"
 unzip_to() {  # unzip_to <zip> <dir>
   if command -v ditto >/dev/null; then ditto -x -k "$1" "$2"
   elif command -v unzip >/dev/null; then unzip -q "$1" -d "$2"

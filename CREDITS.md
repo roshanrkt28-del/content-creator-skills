@@ -16,7 +16,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | animejs-animation | community | MIT | Guide submitted by ziuus in PR #224. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms. |
 | antigravity-design-expert | community | MIT | Guide submitted by ziuus in PR #224. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms. |
 | arcmira-find-quotes | arcmira/mcp | Apache-2.0 | Arcmira |
-| article-illustrations | vipin-si/article-illustrations | MIT | vipin-si |
 | asmr-video | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
 | audio-design | gamedev-skills/awesome-gamedev-agent-skills | Apache-2.0 | https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/audio-design/SKILL.md |
 | avoid-ai-writing | https://github.com/conorbronsdon/avoid-ai-writing | MIT | Guide submitted by conorbronsdon in PR #212. This scope excludes the separate project or service. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms. |
@@ -70,7 +69,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | course-module | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
 | creative-psychology-hooks | gomarble-ai/marketing-agent | MIT | gomarble-ai |
 | customer-psychographic-profiler | community | CC-BY-4.0 | Original AAS prose contributed by MMEHDI0606 in PR #451. Code, cited works and third-party material have separate terms. |
-| dan-koe | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | data-story | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
 | data-storytelling | community | MIT | Adapted for AAS from rmyndharis/antigravity-skills (skills/data-storytelling/SKILL.md). The bundled MIT notice includes the updated upstream credits. |
 | ddd-strategic-design | self | MIT | Original guide by rcigor in PR #98 under the MIT terms in effect on acceptance. Retain LICENSE. Later AAS prose and third-party material have separate terms. |
@@ -115,7 +113,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | gltf-animation-sampler-timing-audit | self | CC-BY-4.0 | Original AAS prose contributed in PR #2873. Code and third-party material have separate terms. |
 | godot-animation | gamedev-skills/awesome-gamedev-agent-skills | Apache-2.0 | https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-animation/SKILL.md |
 | godot-audio | gamedev-skills/awesome-gamedev-agent-skills | Apache-2.0 | https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/godot/godot-audio/SKILL.md |
-| graph | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | grid-stage | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
 | growth-engine | community | MIT | Guide submitted by ProgramadorBrasil in PR #217. Credited to renat. Retain LICENSE for the original contribution. Later AAS additions and third-party material have separate terms. |
 | growth-loops | phuryn/product-engineering | MIT | Pawel Huryn |
@@ -134,7 +131,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | kinetic-launch | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
 | kling-ai-generate-audio | klingai-tech/claude-plugin | MIT | Official Kling AI skill from klingai-tech/claude-plugin (MIT). Retained upstream LICENSE file. |
 | kling-ai-generate-video | klingai-tech/claude-plugin | MIT | Official Kling AI skill from klingai-tech/claude-plugin (MIT). Retained upstream LICENSE file. |
-| kurzgesagt | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | law-explainer-factcheck | this pack | MIT | own |
 | level-design | gamedev-skills/awesome-gamedev-agent-skills | Apache-2.0 | https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/38c4a0267b7fc7e454a53186992ba30d209f04ac/skills/disciplines/level-design/SKILL.md |
 | linkedin-cli | community | MIT | community |
@@ -160,7 +156,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | micro-drama | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
 | minecraft | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | minimal-mono | github.com (MIT): claude-video-editing-skills | MIT | Viprasol |
-| minimalistic-graphics | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | motion-animation | self | CC-BY-4.0 | Original AAS prose contributed in PR #3204. Code and third-party material have separate terms. |
 | motion-art-direction | iart-ai/motion-skills | MIT | https://github.com/iart-ai/motion-skills/blob/eaa73411fc299ef205c89ada88f0d74f018378d1/skills/motion-art-direction/SKILL.md |
 | multi-layer-seo-governance | self | MIT | rider159159 |
@@ -331,7 +326,6 @@ Copied skills are unchanged. Each keeps its own licence; licence texts are in `l
 | indexing-issue-auditor | self | CC-BY-4.0 | Original AAS prose contributed in PR #509. Code and third-party material have separate terms. |
 | pagespeed-enhancer | personal | CC-BY-4.0 | Guide submitted by WHOISABHISHEKADHIKARI in PR #683. Applies to original written content. Code and third-party material have separate terms. |
 | vibecode-production-qa-validator | self | CC-BY-4.0 | Original AAS prose contributed in PR #638. Code and third-party material have separate terms. |
-| stick-figure | github.com (MIT): claude-animation-skills | MIT | Artem Novitckii |
 | boring-marketing-start-here | boringmarketer/boring-marketing-skills | MIT | Boring Marketing, LLC |
 | kling-ai-generate-image | klingai-tech/claude-plugin | MIT | Kling AI |
 
